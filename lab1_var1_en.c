@@ -1,8 +1,6 @@
-/* Lab 1, variant 1 (English prompts, no encoding problems in console). */
 #include <stdio.h>
 #include <math.h>
 
-/* 1. 8-digit number, user chooses which digits go into the sum (0/1). No if. */
 void task1(void)
 {
     char n[16];
@@ -13,12 +11,11 @@ void task1(void)
     for (i = 0; i < 8; i++) {
         printf("Include digit %c (position %d) in the sum? (0/1): ", n[i], i + 1);
         scanf("%d", &flag);
-        total += (n[i] - '0') * flag; /* flag 0 zeroes the digit's contribution */
+        total += (n[i] - '0') * flag;
     }
     printf("Sum: %d\n", total);
 }
 
-/* 2. 6-digit number: even digits -> 0, odd digits -> 1. No if. */
 void task2(void)
 {
     char s[16];
@@ -32,7 +29,6 @@ void task2(void)
     printf("\n");
 }
 
-/* 3. Equations of the triangle sides. */
 static void line(const char *name, double x1, double y1, double x2, double y2)
 {
     double a = y1 - y2;
@@ -55,7 +51,6 @@ void task3(void)
     line("CA", x[2], y[2], x[0], y[0]);
 }
 
-/* 4. Truth table for (!A | !B & C) ~ A, columns separated by tabs. */
 void task4(void)
 {
     int A, B, C, nA, nB, conj, disj, eq;
@@ -74,7 +69,6 @@ void task4(void)
             }
 }
 
-/* 5. abc and xyz -> a+z, b+x, c+y (each on a new line). */
 void task5(void)
 {
     int abc, xyz, a, b, c, x, y, z;
@@ -92,7 +86,6 @@ void task5(void)
     printf("%d\n", c + y);
 }
 
-/* 6. abcd -> ab + cd. */
 void task6(void)
 {
     int n;
@@ -102,7 +95,6 @@ void task6(void)
     printf("ab + cd = %d\n", n / 100 + n % 100);
 }
 
-/* 7. max(x, y) without a conditional operator. */
 void task7(void)
 {
     double x, y;
