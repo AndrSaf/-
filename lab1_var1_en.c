@@ -8,9 +8,11 @@ void task1(void)
 
     printf("Enter an 8-digit number: ");
     scanf("%8s", n);
+        if (scanf("%8s", n) != 1) { printf("Invalid input.\n"); return; }
     for (i = 0; i < 8; i++) {
         printf("Include digit %c (position %d) in the sum? (0/1): ", n[i], i + 1);
         scanf("%d", &flag);
+        if (scanf("%d", &flag) != 1) { printf("Invalid input.\n"); return; }
         total += (n[i] - '0') * flag;
     }
     printf("Sum: %d\n", total);
@@ -23,6 +25,7 @@ void task2(void)
 
     printf("Enter a 6-digit number: ");
     scanf("%6s", s);
+        if (scanf("%6s", s) != 1) { printf("Invalid input.\n"); return 0; }
     printf("Result: ");
     for (i = 0; i < 6; i++)
         printf("%d", (s[i] - '0') % 2);
@@ -45,6 +48,7 @@ void task3(void)
     for (i = 0; i < 3; i++) {
         printf("Vertex %c (x y separated by a space): ", 'A' + i);
         scanf("%lf %lf", &x[i], &y[i]);
+        if (scanf("%lf %lf", &x[i], &y[i]) != 2) { printf("Invalid input.\n"); return 0; }
     }
     line("AB", x[0], y[0], x[1], y[1]);
     line("BC", x[1], y[1], x[2], y[2]);
@@ -75,8 +79,10 @@ void task5(void)
 
     printf("Enter a 3-digit number abc: ");
     scanf("%d", &abc);
+    if (scanf("%d", &abc) != 1) { printf("Invalid input.\n"); return 0; }
     printf("Enter a 3-digit number xyz: ");
     scanf("%d", &xyz);
+    if (scanf("%d", &xyz) != 1) { printf("Invalid input.\n"); return 0; }
 
     a = abc / 100;  b = abc / 10 % 10;  c = abc % 10;
     x = xyz / 100;  y = xyz / 10 % 10;  z = xyz % 10;
@@ -92,6 +98,7 @@ void task6(void)
 
     printf("Enter a 4-digit number abcd: ");
     scanf("%d", &n);
+    if (scanf("%d", &n) != 1) { printf("Invalid input.\n"); return 0; }
     printf("ab + cd = %d\n", n / 100 + n % 100);
 }
 
@@ -101,8 +108,10 @@ void task7(void)
 
     printf("Enter x: ");
     scanf("%lf", &x);
+        if (scanf("%lf", &x) != 1) { printf("Invalid input.\n"); return 0; }
     printf("Enter y: ");
     scanf("%lf", &y);
+        if (scanf("%lf", &y) != 1) { printf("Invalid input.\n"); return 0; }
     printf("max(x, y) = %g\n", (x + y + fabs(x - y)) / 2);
 }
 
