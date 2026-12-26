@@ -1,8 +1,6 @@
-/* Lab 2, variant 1*/
 #include <stdio.h>
 #include <math.h>
 
-/* 1. Convert a number to base 6. */
 void task1(void)
 {
     long long n, m;
@@ -29,7 +27,6 @@ void task1(void)
     printf("\n");
 }
 
-/* 2. Sequence m_i =...*/
 void task2(void)
 {
     long long N, m = 1, i = 1;
@@ -44,7 +41,6 @@ void task2(void)
     printf("First term greater than %lld: m_%lld = %lld\n", N, i, m);
 }
 
-/* 3. Are the digits in ascending order, descending order, or neither? */
 void task3(void)
 {
     long long n;
@@ -78,7 +74,6 @@ void task3(void)
         printf("Digits are not ordered.\n");
 }
 
-/* 4. Sequence of natural numbers ending with 0*/
 void task4(void)
 {
     long long x, sum = 0;
@@ -95,7 +90,6 @@ void task4(void)
     printf("Sum: %lld\n", sum);
 }
 
-/* 5. All three-digit numbers*/
 void task5(void)
 {
     int n, a, b, c, count = 0;
@@ -114,7 +108,6 @@ void task5(void)
     printf("\nTotal: %d numbers\n", count);
 }
 
-/* 6. GCD and LCM of two natural numbers*/
 void task6(void)
 {
     long long a, b, x, y, t, gcd, lcm;
@@ -136,7 +129,6 @@ void task6(void)
     printf("LCM = %lld\n", lcm);
 }
 
-/* 7. n^3 as a sum of n consecutive odd numbers*/
 void task7(void)
 {
     long long n, first, sum = 0, k, term;
@@ -162,7 +154,6 @@ void task7(void)
     printf("\n");
 }
 
-/* 8. Can N be written as a sum of squares of two natural numbers?*/
 void task8(void)
 {
     long long N, a, b, rem;
