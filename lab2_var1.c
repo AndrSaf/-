@@ -7,7 +7,10 @@ void task1(void)
     int digits[70], len = 0, i;
 
     printf("Enter an integer: ");
-    scanf("%lld", &n);
+if (scanf("%lld", &n) != 1) {
+    printf("Invalid input.\n");
+    return;
+}
 
     m = n;
     if (m < 0)
@@ -31,8 +34,11 @@ void task2(void)
 {
     long long N, m = 1, i = 1;
 
-    printf("Enter N: ");
-    scanf("%lld", &N);
+   printf("Enter N: ");
+if (scanf("%lld", &N) != 1) {
+    printf("Invalid input.\n");
+    return;
+}
 
     while (m <= N) {
         i++;
@@ -47,7 +53,10 @@ void task3(void)
     int asc = 1, desc = 1, count = 1, prev, cur;
 
     printf("Enter a number: ");
-    scanf("%lld", &n);
+if (scanf("%lld", &n) != 1) {
+    printf("Invalid input.\n");
+    return;
+}
     if (n < 0)
         n = -n;
 
@@ -80,12 +89,19 @@ void task4(void)
     int i = 1;                          
 
     printf("Enter natural numbers, finish with 0:\n");
-    scanf("%lld", &x);
-    while (x != 0) {
-        if (i % 3 != 0 && x % 3 == 0)
-            sum += x;
-        i++;
-        scanf("%lld", &x);
+if (scanf("%lld", &x) != 1) {
+    printf("Invalid input.\n");
+    return;
+}
+while (x != 0) {
+    if (i % 3 != 0 && x % 3 == 0)
+        sum += x;
+    i++;
+    if (scanf("%lld", &x) != 1) {
+        printf("Invalid input.\n");
+        return;
+    }
+}
     }
     printf("Sum: %lld\n", sum);
 }
@@ -113,7 +129,10 @@ void task6(void)
     long long a, b, x, y, t, gcd, lcm;
 
     printf("Enter two natural numbers: ");
-    scanf("%lld %lld", &a, &b);
+if (scanf("%lld %lld", &a, &b) != 2) {
+    printf("Invalid input.\n");
+    return;
+}
 
     x = a;
     y = b;
@@ -133,8 +152,11 @@ void task7(void)
 {
     long long n, first, sum = 0, k, term;
 
-    printf("Enter a natural number: ");
-    scanf("%lld", &n);
+   printf("Enter a natural number: ");
+if (scanf("%lld", &n) != 1) {
+    printf("Invalid input.\n");
+    return;
+}
     if (n < 1) {
         printf("The number must be natural (1, 2, 3, ...).\n");
         return;
@@ -160,7 +182,10 @@ void task8(void)
     int found = 0;
 
     printf("Enter a natural number N: ");
-    scanf("%lld", &N);
+if (scanf("%lld", &N) != 1) {
+    printf("Invalid input.\n");
+    return;
+}
 
     for (a = 1; 2 * a * a <= N; a++) {
         rem = N - a * a;
@@ -194,8 +219,11 @@ int main(void)
         printf("8 - Sum of two squares\n");
         printf("0 - Exit\n");
         printf("Choose a task: ");
-        scanf("%d", &choice);
-        printf("\n");
+if (scanf("%d", &choice) != 1) {
+    printf("Invalid input.\n");
+    return 0;
+}
+printf("\n");
 
         switch (choice) {
         case 1: task1(); break;
